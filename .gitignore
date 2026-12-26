@@ -1,0 +1,6 @@
+__pycache__/
+*.mp4
+frame_*.png
+kiss_*.png
+starry_*.png
+!previews/*.png
