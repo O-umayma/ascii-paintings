@@ -2,13 +2,11 @@
 
 Short vertical videos where a picture is painted with text characters while the code that draws it is shown underneath.
 
-| The Starry Night | The Kiss | Balloons |
-| --- | --- | --- |
-| ![The Starry Night](previews/starry_night.png) | ![The Kiss](previews/the_kiss.png) | ![Balloons](previews/balloons.png) |
+
+
+ ![The Starry Night](previews/starry_night.png) |
 
 - `starry_night.py`: after Vincent van Gogh, 1889
-- `the_kiss.py`: after Gustav Klimt, 1908
-- `balloons.py`: hot air balloons from dawn to night
 
 ## Run it
 
