@@ -4,9 +4,11 @@ Short vertical videos where a picture is painted with text characters while the 
 
 
 
- ![The Starry Night](previews/starry_night.png) |
+
+ ![The Starry Night](previews/starry_night.png) 
 
 - `starry_night.py`: after Vincent van Gogh, 1889
+
 
 ## Run it
 
@@ -33,6 +35,3 @@ Settings such as colours, length and glow are near the top of each file. If the 
 
 Each frame is a grid of small colour dots made with NumPy. A character is placed on every cell, then Pillow draws the code panel and ffmpeg joins the frames into a video. In The Starry Night, about 30,000 brush strokes follow a map of wind directions, which is what makes the sky swirl.
 
-## Credits
-
-The idea for the painting videos came from a reel by @alpersahintech on Instagram. The code here was written from scratch in Python with the help of Claude.
